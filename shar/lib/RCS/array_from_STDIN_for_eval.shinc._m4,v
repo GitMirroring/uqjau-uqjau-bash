@@ -1,0 +1,166 @@
+head	1.5;
+access;
+symbols;
+locks
+	rodmant:1.5; strict;
+comment	@# @;
+
+
+1.5
+date	2012.11.07.02.06.25;	author rodmant;	state Exp;
+branches;
+next	1.4;
+
+1.4
+date	2012.11.07.02.06.00;	author rodmant;	state Exp;
+branches;
+next	1.3;
+
+1.3
+date	2012.07.22.12.14.07;	author rodmant;	state Exp;
+branches;
+next	1.2;
+
+1.2
+date	2012.01.19.01.10.16;	author rodmant;	state Exp;
+branches;
+next	1.1;
+
+1.1
+date	2011.12.15.02.09.17;	author rodmant;	state Exp;
+branches;
+next	;
+
+
+desc
+@@
+
+
+1.5
+log
+@*** empty log message ***
+@
+text
+@#!/bin/false intended-to-be-sourced
+
+# ====================================================================
+# Copyright (c) 2011 _Tom_Rodman_email
+# --------------------------------------------------------------------
+
+# -- Software License --
+# This program is free software: you can redistribute it and/or modify
+# it under the terms of the GNU General Public License as published by
+# the Free Software Foundation, either version 3 of the License, or
+# (at your option) any later version.
+#
+# This program is distributed in the hope that it will be useful,
+# but WITHOUT ANY WARRANTY; without even the implied warranty of
+# MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+# GNU General Public License for more details.
+#
+# You should have received a copy of the GNU General Public License
+# along with this program.  If not, see <http://www.gnu.org/licenses/>.
+# ---
+
+# ====================================================================
+# RCS INFORMATION (do not touch fields bounded by $)
+# --------------------------------------------------------------------
+#     $Date: 2012/07/22 12:14:07 $   (GMT)
+# $Revision: 1.3 $
+#   $Author: rodmant $ (aka last changed by)
+#   $Locker: rodmant $
+#   $Source: /usr/local/7Rq/package/cur/bash-2011.01.01/shar/lib/RCS/array_from_STDIN_for_eval.shinc._m4,v $
+#      $Log: array_from_STDIN_for_eval.shinc._m4,v $
+#      Revision 1.3  2012/07/22 12:14:07  rodmant
+#      *** empty log message ***
+#
+#      Revision 1.2  2012/01/19 01:10:16  rodmant
+#      *** empty log message ***
+#
+# --------------------------------------------------------------------
+
+array_from_STDIN_for_eval()
+{ 
+  # -------------------------------------------------------------------- 
+  # Synopsis:  Build bash array or list from STDIN. You need to
+  # eval the STDOUT of this function.
+  # -------------------------------------------------------------------- 
+  local arrayname=$1
+  local line i=0
+  while read -r line;do
+    # TBD: meta quote contents of $line /could contain a " for ex/
+    echo $arrayname\[$i\]=\'"$line"\'
+    let i++ || :
+  done
+}
+@
+
+
+1.4
+log
+@*** empty log message ***
+@
+text
+@d49 1
+a49 1
+    echo $arrayname\[$i\]=\""$line"\"
+@
+
+
+1.3
+log
+@*** empty log message ***
+@
+text
+@a2 1
+
+d25 2
+a26 2
+#     $Date: 2012/01/19 01:10:16 $   (GMT)
+# $Revision: 1.2 $
+d31 3
+d42 2
+a43 1
+  # Synopsis:  Build bash array or list from STDIN; eval the STDOUT.
+@
+
+
+1.2
+log
+@*** empty log message ***
+@
+text
+@a2 3
+# -------------------------------------------------------------------- 
+# Synopsis:  TBD
+# -------------------------------------------------------------------- 
+d6 12
+d19 3
+a21 2
+_STANDALONE_FILE_LICENSE
+# --------------------------------------------------------------------
+d26 2
+a27 2
+#     $Date: 2011/05/22 11:40:52 $   (GMT)
+# $Revision: 1.28 $
+d30 5
+a34 2
+#   $Source: /usr/local/7Rq/package/cur/main-2010.11.26/lib/sh/RCS/_29r_sh.m4,v $
+#      $Log: _29r_sh.m4,v $
+d38 5
+a42 1
+{ local arrayname=$1
+a49 1
+
+@
+
+
+1.1
+log
+@Initial revision
+@
+text
+@d1 22
+a22 1
+#!/bin/false
+@
